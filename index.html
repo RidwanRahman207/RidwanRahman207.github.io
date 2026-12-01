@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ridwan Rahman</title>
+<meta name="description" content="Ridwan Rahman, research assistant at North South University working on wearable health sensing and memristive circuits.">
+<style>
+  body { margin: 0; background: #fff; color: #222; font: 17px/1.65 Georgia, "Times New Roman", serif; }
+  main { max-width: 680px; margin: 0 auto; padding: 64px 24px; }
+  a { color: #222; text-decoration: underline; text-decoration-color: #bbb; text-underline-offset: 3px; }
+  a:hover { text-decoration-color: #222; }
+  p { margin: 0 0 1em; }
+
+  .header { display: flex; align-items: center; gap: 24px; margin-bottom: 36px; }
+  .photo, .photo-fallback { width: 96px; height: 96px; border-radius: 50%; flex-shrink: 0; }
+  .photo { object-fit: cover; display: block; }
+  .photo-fallback { display: none; align-items: center; justify-content: center; background: #eee; color: #888; font-size: 28px; }
+
+  h1 { font-weight: normal; font-size: 34px; margin: 0 0 4px; letter-spacing: -0.01em; }
+  .links { font-size: 15px; color: #999; }
+
+  h2 { font: 13px/1.4 -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; letter-spacing: 0.14em;
+       text-transform: uppercase; color: #333; margin: 46px 0 14px; }
+
+  .news { display: grid; grid-template-columns: 90px 1fr; gap: 12px; margin-bottom: 6px; }
+  .news span:first-child { color: #999; font-size: 15px; }
+
+  .entry { margin-bottom: 22px; }
+  .meta { color: #555; font-size: 15px; }
+  .meta b { color: #222; }
+  .meta i { color: #666; }
+
+  footer { margin-top: 60px; color: #aaa; font-size: 14px; }
+
+  @media (max-width: 520px) {
+    h1 { font-size: 28px; }
+    .header { gap: 16px; }
+    .photo, .photo-fallback { width: 72px; height: 72px; font-size: 22px; }
+    .news { grid-template-columns: 1fr; gap: 0; margin-bottom: 12px; }
+  }
+</style>
+</head>
+<body>
+<main>
+
+  <div class="header">
+    <img class="photo" src="photo.jpg" alt="Ridwan Rahman"
+         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+    <div class="photo-fallback">RR</div>
+
+    <div>
+      <h1>Ridwan Rahman</h1>
+      <div class="links">
+        <!-- <a href="https://scholar.google.com/citations?user=EL6kRWwAAAAJ">Scholar</a> · -->
+        <a href="https://github.com/RidwanRahman207">GitHub</a> ·
+        <a href="https://orcid.org/0009-0000-3072-6265">ORCID</a> ·
+        <a href="https://www.linkedin.com/in/ridwan-rahman-207c">LinkedIn</a> ·
+        <a href="mailto:ridwan.rahman06@northsouth.edu">Email</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ ABOUT (each <p> is one paragraph) ============ -->
+  <p>
+    I'm currently a research assistant at North South
+    University in Dhaka, Bangladesh, where I also did my Bachelor's in Electrical &amp; Electronic Engineering.
+  </p>
+  <p>
+    At the <a href="https://sites.google.com/northsouth.edu/mahzabeenlab/home">HUMAIN Lab</a> , I build low-cost wearables to assist the elderly citizens of Bangladesh, 
+    under the supervision of Dr. Fariah Mahzabeen. 
+  </p>
+  <p>
+    I also work on compact modelling of resistive switching memory devices, and simulating Hopfield-based associative memory circuits under the supervision of Dr. Nafisa Noor.
+  </p>
+
+  <h2>News</h2>
+  <div class="news"><span>Sep 2026</span><span>Presented my paper on ambient light noise characterization in wearable PPG at UPoN 2026, Messina.</span></div>
+  <div class="news"><span>Jul 2026</span><span>Presented my paper on PPG-based cuffless blood pressure estimation at IEEE EMBC 2026, Toronto.</span></div>
+  <div class="news"><span>2025</span><span>SignSpeak, our sign language glove, won the departmental capstone showcase at NSU.</span></div>
+  <div class="news"><span>2025</span><span>Graduated with a B.Sc. in EEE from North South University.</span></div>
+
+
+  <h2>Publications</h2>
+
+  <div class="entry">
+    <span>Non-Gaussian Ambient Light Cancellation Overflow Noise in Wrist and Finger Photoplethysmography: A Statistical Characterization using the MAX30102 Sensor</span>
+    <div class="meta"><b>Ridwan Rahman</b> and Fariah Mahzabeen<br><i>UPoN 2026 · Springer Proceedings in Physics</i> (oral presentation)</div>
+  </div>
+
+  <div class="entry">
+    <span>Comparative Analysis of PPG-Based Blood Pressure Estimation Using Lean Machine Learning on Beat-Level and Segment-Average Targets</span>
+    <div class="meta"><b>Ridwan Rahman</b>, Mohammed Mofiz Uddin, and Fariah Mahzabeen<br><i>IEEE EMBC 2026</i> (poster presentation)</div>
+  </div>
+
+  <h2>Projects</h2>
+
+  <div class="entry">
+    <span>SignSpeak: a camera-free sign language glove</span>
+    <div class="meta">Capstone Senior Design, supervised by Dr. Sifat Momen<br><i>
+  </div>
+
+</main>
+</body>
+</html>
